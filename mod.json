@@ -3,7 +3,7 @@
   "displayName": "Infinity Mod",
   "author": "Zero",
   "description": "RU: Этот мод добавляет бесконечное количество новых заводов, турелей, юнитов и функций, которых вы ещё нигде не видели.\n\nENG: This mod adds an endless stream of new factories, turrets, units and features you've never seen before.",
-  "version": "0.95.1_beta",
+  "version": "0.95.2_beta",
   "minGameVersion": "160",
   "main": "infinitymod.InfinityMod",
   "java": true,

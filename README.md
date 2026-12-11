@@ -20,20 +20,25 @@ Needs Mindustry v8, build 160 or newer. Made and tested on PC. It should run on 
 
 ---
 
-# Infinity Mod 0.95.1 beta
+# Infinity Mod 0.95.2 beta
 **Логистическое обновление**
 
 Большой контентный мод для Mindustry. Юниты до восьмого тира, больше двадцати турелей, свои материалы, жидкости и механики, которых нет в ванили. Всё стоит в обычных вкладках стройки рядом с ванильными блоками. Если непонятно, что делает блок, в главном меню есть памятка по всему моду.
 
 
-## Что нового в 0.95.1
-- **Фен.** Турель без урона. Сдувает врагов и их пули в конусе на 15 клеток, заодно сушит лужи и тушит пожары. Если дуть 20 секунд без перерыва, перегревается.
-- **Улучшенная плавильня кинетического сплава.** 4x4, два сплава в секунду (ванильная даёт 0,8). Сырья на сплав берёт меньше, энергии на треть меньше.
-- **Карточка юнита.** Наведите курсор на любого юнита, хоть своего, хоть вражеского. Он подсветится, а справа сверху будут здоровье, броня, щит, тир и перезарядка.
-- **Песочница.** Быстрый источник предметов, до 3600 штук в секунду на сторону. И подстраиваемый: сам смотрит, что нужно соседу, и даёт заводу всё сырьё, а турели самые сильные патроны.
-- **Скорость до x32** в одиночной игре. Включается в настройках мода, пункт «Опасный режим». Опасный, потому что на x16 и выше пули иногда пролетают сквозь стены.
-- **Гиперновая и Сверхновая** теперь носят на корпусе светящиеся шары плазмы.
-- **Баланс.** Ослабил Фантом, Инферно, Протуберанец и квантовые патроны. Они били в два-три раза сильнее, чем должны были.
+## Что нового в 0.95.2
+- **«Нимб».** Большая ремонтная турель 3x3. Чинит тремя лучами сразу, а раз в 5 секунд волной подлечивает всех своих в 15 клетках.
+- **Игломёт.** Иглы застревают во враге и жалят ещё несколько секунд. Ториевые облучают, споровые отравляют. Застрять может до десяти игл, и все они видны на корпусе.
+- **Арбалет.** Ранняя турель 2x2 на меди и свинце, ставится сразу после рассеивателя. Перед выстрелом взводит плечи, а стрелы торчат из врагов.
+- **Рикошет** стал заметно сильнее. Раньше он бил как «Двойня», теперь его осколки доводят до цели, а кремний делает пули самонаводящимися.
+- **Ветер.** У него есть направление, порывы и иногда ураганы, о которых предупреждают за 20 секунд. Ветряк на острове даёт до ×1,35, в ущелье почти ничего, а то, что стоит выше по ветру, его закрывает. Роза ветров у мини-карты. Авиацию без пилота сносит, юнита, которым вы управляете, нет.
+- **Окно турели.** Можно выбрать сразу много турелей (Shift+рамка, двойной щелчок) и задать режим целей целому виду. Галочка «Линии к целям» показывает, кто куда стреляет.
+- **Один шип в меню.** Ставите его к стене, и он сам становится шипом этой стены, если тот изучен.
+- Перед заставкой теперь полёт к звезде. Кнопки мода в углу можно сдвинуть в настройках, если они легли поверх другого мода. И пачка исправлений: в английской игре больше нет русских кнопок, водный разгрузчик берёт из желоба, процессор на взлетевшем корабле видит так же далеко, как на земле.
+
+
+## Что было в 0.95.1
+Турель «Фен», которая сдувает врагов и пули, плавильня кинетического сплава 4x4 на 2 сплава в секунду, карточка юнита при наведении, быстрый и подстраиваемый источники для песочницы, скорость до x32 в одиночной игре и нерф Фантома, Инферно, Протуберанца и квантовых патронов.
 
 
 ## Что было в 0.95
@@ -67,8 +72,9 @@ Needs Mindustry v8, build 160 or newer. Made and tested on PC. It should run on 
 - Языки: русский и английский.
 
 
-## Discord
+## Discord и GitHub
 Новости, баги и идеи: [discord.gg/JyrTUKtGU](https://discord.gg/JyrTUKtGU)
+Версия без Steam, в том числе для Android: [github.com/MZHZE/infinity-mod](https://github.com/MZHZE/infinity-mod)
 
 
 ## Авторы
@@ -77,20 +83,25 @@ Needs Mindustry v8, build 160 or newer. Made and tested on PC. It should run on 
 
 ---
 
-# Infinity Mod 0.95.1 beta
+# Infinity Mod 0.95.2 beta
 **The Logistics Update**
 
 A big content mod for Mindustry. Units up to tier 8, over twenty turrets, plus new materials, liquids and mechanics you won't find in vanilla. Everything sits in the normal build tabs next to the vanilla blocks. If you're not sure what a block does, there's a guide to the whole mod in the main menu.
 
 
-## New in 0.95.1
-- **Hair Dryer.** A turret with no damage at all. It blows enemies and their bullets away in a 15-tile cone, and while it's at it, dries puddles and puts out fires. Run it for 20 seconds straight and it overheats.
-- **Advanced Surge Smelter.** 4x4, two surge alloy per second (the vanilla one makes 0.8). Takes less material per alloy and a third less power.
-- **Unit card.** Hover over any unit, yours or the enemy's. It gets an outline, and its health, armor, shield, tier and reload show up in the top right.
-- **Sandbox.** A fast item source that pushes up to 3600 items per second per side. And an adaptive one that checks what its neighbor needs: every input for a factory, the strongest ammo for a turret.
-- **Speed up to x32** in singleplayer. Turn on "Dangerous mode" in the mod settings. It's called that because at x16 and above, bullets sometimes fly through walls.
-- **Hypernova and Supernova** now carry glowing plasma orbs on their hulls.
-- **Balance.** Nerfed Phantom, Inferno, Prominence and quantum ammo. They were hitting two to three times harder than they should.
+## New in 0.95.2
+- **Halo.** A big 3x3 repair turret. It repairs with three beams at once, and every 5 seconds a wave patches up all your units within 15 tiles.
+- **Needler.** Its needles stick in enemies and keep stinging for a few seconds. Thorium ones irradiate, spore ones poison. Up to ten can stick in one unit, and you can see every one of them on the hull.
+- **Crossbow.** An early 2x2 turret on copper and lead, unlocked right after the Scatter. It draws its limbs back before every shot, and the bolts stay stuck in enemies.
+- **Ricochet** hits a lot harder now. It used to do about as much as a Duo. Now its shards home in, and silicon ammo makes the shots seek targets.
+- **Wind.** It has a direction, gusts and the occasional hurricane, with a 20-second warning. A wind turbine on an island gets up to x1.35, in a canyon almost nothing, and anything upwind blocks it. The wind rose sits next to the minimap. Aircraft with no pilot get pushed around, the unit you control doesn't.
+- **Turret window.** Select lots of turrets at once (Shift+drag, double-click) and set target priority for a whole turret type. The "Lines to targets" checkbox shows who is shooting at what.
+- **One Spike in the menu.** Put it next to a wall and it becomes that wall's spike, as long as you've researched it.
+- A flight to a star now plays before the intro. You can shift the mod's corner buttons in the settings if they cover another mod. Plus a bunch of fixes: no more Russian buttons in the English game, the water unloader takes from troughs, and a processor on a flying ship sees as far as on the ground.
+
+
+## From 0.95.1
+The Hair Dryer turret that blows enemies and bullets away, a 4x4 surge smelter making 2 alloy per second, a unit card on hover, fast and adaptive sources for sandbox, up to x32 speed in singleplayer, and a nerf for Phantom, Inferno, Prominence and quantum ammo.
 
 
 ## From 0.95
@@ -124,8 +135,9 @@ That update was about moving stuff around: fast, far, and without miles of conve
 - Languages: English and Russian.
 
 
-## Discord
+## Discord and GitHub
 News, bug reports and ideas: [discord.gg/JyrTUKtGU](https://discord.gg/JyrTUKtGU)
+Without Steam, or on Android: [github.com/MZHZE/infinity-mod](https://github.com/MZHZE/infinity-mod)
 
 
 ## Credits
