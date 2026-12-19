@@ -5,7 +5,7 @@
 ## Установка
 
 - **Из игры (проще всего):** «Модификации» ⇒ «Браузер модификаций» ⇒ найдите Infinity Mod ⇒ «Скачать». Игра сама скачает последний релиз и потом подскажет, когда выйдет обновление.
-- **Вручную:** скачайте `infinity-mod.jar` из [последнего релиза](../../releases/latest), затем в игре «Модификации» ⇒ «Импортировать модификацию» ⇒ «Импортировать файл».
+- **Вручную:** скачайте `infinity-mod.jar` из [последнего релиза](https://github.com/MZHZE/infinity-mod/releases/latest), затем в игре «Модификации» ⇒ «Импортировать модификацию» ⇒ «Импортировать файл».
 - **Steam:** тот же мод есть в [Мастерской](https://steamcommunity.com/sharedfiles/filedetails/?id=3851173717). Если вы уже подписаны там, из браузера модов ставить не нужно: будет два одинаковых мода.
 
 Нужна Mindustry v8, сборка 160 или новее. Делался и проверялся на ПК. На Android 8+ должен работать, но на телефонах проверен мало: если вылетает, пришлите infinity-mod-log.txt в [Discord](https://discord.gg/JyrTUKtGU). На iOS игра Java-моды не запускает.
@@ -15,7 +15,7 @@
 ## Install
 
 - **In game (easiest):** Mods ⇒ Mod Browser ⇒ find Infinity Mod ⇒ Install. The game downloads the latest release and tells you when an update is out.
-- **Manually:** download `infinity-mod.jar` from the [latest release](../../releases/latest), then in game go to Mods ⇒ Import Mod ⇒ Import File.
+- **Manually:** download `infinity-mod.jar` from the [latest release](https://github.com/MZHZE/infinity-mod/releases/latest), then in game go to Mods ⇒ Import Mod ⇒ Import File.
 - **Steam:** the same mod is on the [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3851173717). If you're already subscribed there, don't install it from the browser too, or you'll end up with two copies.
 
 Needs Mindustry v8, build 160 or newer. Made and tested on PC. It should run on Android 8+, but it hasn't seen many phones yet: if it crashes, send infinity-mod-log.txt on [Discord](https://discord.gg/JyrTUKtGU). iOS doesn't run Java mods.
@@ -24,35 +24,33 @@ Needs Mindustry v8, build 160 or newer. Made and tested on PC. It should run on 
 
 ---
 
-# Infinity Mod 0.96 beta
-**Оружейное обновление**
+# Infinity Mod 0.96.1 beta
+**Командная работа**
 
-Большой контентный мод для Mindustry. Юниты до восьмого тира, около сорока турелей, свои материалы, жидкости и механики, которых нет в ванили. Всё стоит в обычных вкладках стройки рядом с ванильными блоками. Если непонятно, что делает блок, в главном меню есть памятка по всему моду.
-
-
-## Что нового в 0.96
-- **Ракетная шахта «Гром».** Собирает ракету из боевых частей, ГСН, термобарита и пластана и бьёт на 200 клеток: створки откидываются, ракета уходит в облака, на цели идёт отсчёт, потом вспышка и гриб дыма. Заодно это ПРО: в 60 клетках сбивает тяжёлые снаряды, крылатые ракеты и чужие удары. Есть авто-удар по самой плотной толпе.
-- **Баллиста, модульная пушка и ещё четыре.** Баллиста кидает колья на 32 клетки, кол прошивает строй насквозь мимо брони и пригвождает к земле. Модульную пушку 3x3 собирают из стволов, магазина, охладителя, прицела и ускорителя. Плюс Плазморез (луч раскаляется на одной цели), Воронка (стягивает врагов и глотает их пули), кислотный распылитель и Капкан под полом.
-- **Турели с трюком.** Рельсотрон, ствол которого тянут сегментами: чем длиннее, тем дальше и больнее. Всеядная стреляет любым предметом с конвейера, и каждый бьёт по-своему: селитра поджигает, торий облучает. Пересмешник берёт оружие врагов, убитых рядом. Шар-таран катится по строю и отскакивает от скал, Отбойник его разгоняет. Росянка растёт, пока ест врагов. Отшельник встаёт на ноги, уходит на новое место и окапывается. Аэростат держит зенитку в воздухе, а трос между аэростатами режет авиацию.
-- **Оптика.** Излучатель бьёт лучом на 60 клеток, зеркала поворачивают луч, призма делит его надвое, линза собирает несколько лучей в один сильнее, а гелиостат принимает луч и сам наводит его на врага. Свои постройки луч не задевает.
-- **Взрывчатка.** Термобарит: облако, вспышка, вакуум, и враг, умерший в облаке, взрывается сам. Селитра и гексоген: короткий резкий взрыв мимо брони, который крошит стены. Их берут все турели на взрывчатой смеси. Нитроглицерин рвётся от удара и от пожара, а труба с ним работает как бикфордов шнур.
-- **Плутоний.** Реактор-размножитель облучает торий, радиохимический завод растворяет топливо в кислоте и выделяет плутоний. Запасы фонят и облучают всех вокруг, своих тоже. Больше 320 в одной постройке — критическая масса и ядерный взрыв с заражённой зоной. Патрон из плутония тоже оставляет заражение.
-- **Взрывные работы.** Динамитная шашка, фугас и подрывная машинка сносят скалы, а под ними бывает руда. Заряды рвутся цепочкой, их можно подорвать сигналом.
-- **Конструктор юнитов.** Сборочный цех 5x5: выбираете шасси (гусеницы или ноги, три размера), материал корпуса, ванильное оружие в каждое гнездо и модули вроде щита и ремонта. С деталями юнит дорастает до Т5.
-- **Фиолетовые подлодки.** Минога, Мурена, Скат, Удильщик и Кракен. Под водой неуязвимы, всплывают на залп ракетами и торпедами, а ракеты может сбить ПВО.
-- **Производство.** Модули к любому заводу: разгон, экономия, удвоение, выходной порт. Проппант и буровой раствор ускоряют нефтяную вышку и буры. Пластановый тигель 3x3, большая плавильня металлолома, большая точка приёма курьеров.
-- **Логистика.** Континентальная катапульта 8x8 бьёт на 330 клеток по 2000 предметов. Турели стреляют прямо на грузовом конвейере и в клешне крана, ток берут проводом от ближайшего узла. У площадок режимы «Ждать цель», «Держать» и «Пускать всегда». Пластановый и карбоновый конвейеры сами ставят мост через препятствие.
-- **Подписи на постройках** (клавиша End): сколько реально идёт по ленте и трубе, патроны турелей, прогресс заводов и чего им не хватает, насколько работает бур. Каждый вид выключается в настройках мода.
-- **Аварийный радар** больше не висит на экране: новая тревога видна несколько секунд и сворачивается в маленький значок. Можно выбрать, за какими реакторами следить, и выключить ненужные виды тревог.
-- И пачка исправлений. Главное: по сети на поздних волнах больше не выкидывает игроков. Ещё вода видна во всех желобах-маршрутизаторах, глубинный бур при ускорении не раздаёт пластан даром, реактор тёмной материи не взрывается от ускорения времени.
+В Infinity можно собрать юнита под свою задачу, поставить на него пушки и отправить на фронт. А можно весь вечер переделывать подачу меди и свинца на один завод. Для второго случая я наконец добавил разгрузчик с выбором нескольких предметов.
 
 
-## Что было в 0.95.1 и 0.95.2
-Ремонтная турель «Нимб», Игломёт, Арбалет и усиленный Рикошет, ветер с порывами и ураганами, выбор многих турелей сразу, один шип в меню, турель «Фен», плавильня сплава 4x4, карточка юнита при наведении, источники для песочницы и скорость до x32.
+## Что нового в 0.96.1
+- **Пластановый разгрузчик.** До 40 предметов в секунду против 11 у обычного. Можно выбрать один ресурс или оставить фильтр пустым. Если конвейер забит, быстрее он от этого не поедет.
+- **Мульти-разгрузчик.** Отметьте, например, медь, свинец и титан. Пока титана на складе нет, разгрузчик чередует медь и свинец. Когда титан появится, он сам вернётся в очередь. Общая скорость до 20 предметов в секунду. Снимете все отметки — выдача остановится.
+- **Водный разгрузчик.** Два одинаковых завода теперь могут делиться сырьём без труб. Поставьте разгрузчик между компрессорами пластана и выберите нефть. Если у одного было 30 единиц, а у второго 0, без расхода у обоих останется по 15.
+- **Права на сервере.** Хост может запретить новичкам строить ториевые реакторы на первые 2–30 минут. Таймер идёт с первого входа или только во время игры. Отдельно настраиваются снос, стрельба, управление юнитами, чат и другие действия. Есть режим «Только полёт».
 
 
-## Что было в 0.95
-Обновление про перевозку грузов. Вакуумная труба (капсулы летят 30 клеток в секунду и везут предметы, юнитов и постройки), дроны-курьеры и тяжеловоз на 400 предметов, грузовой космодром между секторами, площадки на 1000 предметов, грузовой конвейер под Т5, насосная станция на 1080 в секунду. Ещё катер «Нерпа», флот кораблей из построек, коллапсер материи с чёрной дырой, зеркальный щит, восемь реакций статусов и мелочи вроде Ctrl+Z для стройки, тактического зума и групп войск.
+## Где включить ограничения
+Откройте «Настройки → Игра → Права на сервере». Та же кнопка есть в разделе Infinity Mod. Включите ограничения и временные запреты, задайте время и откройте «Запреты для новичков». Галочка означает запрет. Личные права игрока заменяют общие и временные правила. На выделенном сервере администратор открывает меню командой /rights.
+
+
+## Что починил
+- В сетевой игре у юнитов из сборочного цеха теперь видны пушки и у других игроков. На Серпуло при автоматическом заполнении вражеского ядра туда больше не попадают плутоний и другие предметы мода.
+- Исправил вылет при разборке основания рельсотрона. Поправил учёт дальности у Росянки, излучателя луча и линзы.
+- Поправил цепную реакцию криопушки. После раскола юнит на две секунды получает иммунитет к повторной заморозке.
+- У Пересмешника можно стрелять трофейным оружием вручную. Поправил трофеи с юнитов ядра.
+- При прокладке карбонового моста видно весь пролёт. Гидронасосы перестали брать воду сквозь понтон.
+
+
+## Если пропустили 0.96
+В оружейном обновлении появились шахта «Гром», Баллиста, модульная пушка и рельсотрон с наборным стволом. Луч излучателя можно повернуть зеркалом, разделить призмой и снова собрать линзой. В сборочном цехе выбираете шасси, оружие и модули для своего юнита. Подлодки уходят под воду, а турель «Отшельник» умеет сама дойти до новой позиции.
 
 
 ## Что ещё есть в моде
@@ -85,35 +83,33 @@ Needs Mindustry v8, build 160 or newer. Made and tested on PC. It should run on 
 
 ---
 
-# Infinity Mod 0.96 beta
-**The Weapons Update**
+# Infinity Mod 0.96.1 beta
+**Teamwork**
 
-A big content mod for Mindustry. Units up to tier 8, about forty turrets, plus new materials, liquids and mechanics you won't find in vanilla. Everything sits in the normal build tabs next to the vanilla blocks. If you're not sure what a block does, there's a guide to the whole mod in the main menu.
-
-
-## New in 0.96
-- **The Thunder missile silo.** It builds a missile from warheads, a seeker head, thermobarite and plastanium and hits anything within 200 tiles: the doors swing open, the missile climbs into the clouds, the target gets a countdown, then a flash and a mushroom of smoke. It's missile defense too: within 60 tiles it shoots down heavy shells, cruise missiles and enemy strikes. There's an auto strike for the thickest crowd.
-- **Ballista, Modular Cannon and four more.** The Ballista throws stakes up to 32 tiles, and a stake goes through the whole column, ignores armor and pins ground units in place. The 3x3 Modular Cannon is assembled from barrels, a magazine, a cooler, a scope and an accelerator. Plus the Plasma Cutter (a beam that heats up on one target), the Vortex (pulls enemies in and swallows their bullets), the Acid Sprayer and the Pit Trap under the floor.
-- **Trick turrets.** A railgun whose barrel you lay out in segments: the longer it is, the further and harder it hits. The Omnivore fires any item from a conveyor, and each one acts differently: saltpeter sets things on fire, thorium irradiates. The Mockingbird takes the weapons of enemies killed nearby. The Ram Ball rolls through a column and bounces off rocks, and the Bumper speeds it up. The Sundew grows as it eats enemies. The Hermit gets up on legs, walks to a new spot and digs in. The Barrage Balloon keeps an AA gun in the air, and the cable between two balloons cuts through aircraft.
-- **Optics.** The Beam Emitter fires a beam up to 60 tiles, mirrors turn it, a prism splits it in two, a lens merges several beams into one stronger beam, and a heliostat catches a beam and aims it at enemies by itself. The beam ignores your own buildings.
-- **Explosives.** Thermobarite: cloud, flash, vacuum, and an enemy that dies in the cloud blows up too. Saltpeter and hexogen: a short, sharp blast that ignores armor and crumbles walls. Every blast compound turret takes them. Nitroglycerin goes off from a hit or a fire, and a pipe full of it works as a fuse.
-- **Plutonium.** The Breeder Reactor irradiates thorium, and the Reprocessing Plant dissolves the fuel in acid and extracts the plutonium. Stockpiles are radioactive and irradiate every unit around, yours included. More than 320 in one building is a critical mass: a nuclear blast and a contaminated zone. Plutonium ammo leaves contamination too.
-- **Blasting.** Blast charges, demolition charges and a blasting machine clear rocks, and sometimes there's ore underneath. Charges go off in a chain, and a signal can set them off.
-- **Unit Constructor.** A 5x5 assembly plant: pick a chassis (treads or legs, three sizes), a hull material, a vanilla weapon for every slot and modules like a shield or repair. With better parts a unit grows up to T5.
-- **Purple submarines.** Lamprey, Moray, Manta, Anglerfish and Kraken. Nothing can hit them underwater. They surface for a salvo of missiles and torpedoes, and anti-air can shoot the missiles down.
-- **Production.** Modules for any factory: overclock, economy, doubling, output port. Proppant and drilling fluid speed up the oil extractor and drills. A 3x3 Plastanium Crucible, a Large Melter and a Large Drop Point for couriers.
-- **Logistics.** The 8x8 Continental Driver reaches 330 tiles with 2000 items per shot. Turrets fire while riding a payload conveyor or hanging from a crane, and they draw power through a wire from the nearest node. Pads got modes: "Wait for target", "Hold" and "Always launch". Plastanium and carbon conveyors bridge over obstacles by themselves.
-- **Building labels** (End key): what actually moves along a belt or a pipe, turret ammo, factory progress and what a factory is missing, how hard a drill is working. Every kind can be turned off in the mod settings.
-- The **alert radar** no longer sits on your screen: a new alert shows for a few seconds and folds into a small icon. You choose which reactors it watches and can turn off alert kinds you don't need.
-- And a pile of fixes. The big one: late waves no longer kick players out in multiplayer. Also, water shows in every flume router, the deep drill no longer hands out free plastanium at high game speed, and the dark matter reactor no longer explodes when you speed up time.
+You can spend an evening designing a unit and fitting it with weapons, or you can spend it trying to feed copper and lead into the same factory. I finally added a multi-item unloader for the second group.
 
 
-## From 0.95.1 and 0.95.2
-The Halo repair turret, the Needler, the Crossbow and a stronger Ricochet, wind with gusts and hurricanes, multi-select for turrets, one Spike in the menu, the Hair Dryer turret, a 4x4 surge smelter, a unit card on hover, sandbox sources and up to x32 speed.
+## New in 0.96.1
+- **Plastanium Unloader.** Moves up to 40 items per second. The standard unloader moves 11. Pick one item or leave the filter empty to move anything the destination accepts. A full belt will still hold up the line.
+- **Multi-Unloader.** Select copper, lead and titanium. While the vault is out of titanium, the unloader alternates between copper and lead. Titanium rejoins the rotation as soon as it arrives. The total limit is 20 items per second. Clear all selections to stop it.
+- **Water Unloader.** Identical factories can now share liquid inputs without pipes. Place one between two Plastanium Compressors and select oil. With production paused, 30 units in one and none in the other will settle at 15 each.
+- **Server permissions.** Hosts can restrict thorium reactor construction for the first 2 to 30 minutes. Count from the first join or count only time online. Set separate rules for dismantling, firing, unit control, chat and more. A flight-only preset is included.
 
 
-## From 0.95
-That update was about moving stuff around. The Vacuum Tube (capsules fly at 30 tiles per second carrying items, units and buildings), courier drones and a hauler that takes 400 items, a cargo spaceport between sectors, pads that hold 1000 items, a payload conveyor that fits T5 units, a pump station moving 1080 per second. Also the Seal hovercraft, fleets of ships built from blocks, the Matter Collapser with a black hole inside, the Mirror Shield, eight status reactions and small stuff like Ctrl+Z for building, tactical zoom and control groups.
+## Where to find permissions
+Open Settings → Game or Settings → Infinity Mod. Look for the server permissions button at the top, labelled «Права на сервере». Enable restrictions and temporary rules, set the timer and choose which actions to block. A check mark means an action is blocked. Personal permissions replace the default and newcomer rules. Dedicated server admins can use /rights.
+
+
+## Fixes
+- Other players can now see the weapons on custom units in multiplayer. On Serpulo, automatic enemy core filling now excludes plutonium and other mod items.
+- Fixed a crash when dismantling the railgun base. Corrected range handling for the Sundew, Beam Emitter and Lens.
+- Fixed repeated shattering of the same frozen target during a Cryo Cannon chain reaction.
+- The Mockingbird can fire captured weapons under manual control. Fixed trophies from core units.
+- The full span of a carbon bridge is visible during placement. Pumps no longer draw water through pontoons.
+
+
+## If you missed 0.96
+The Weapons Update brought the Thunder missile silo, Ballista, Modular Cannon and a railgun with an extendable barrel. Turn a beam with a mirror, split it with a prism and focus it with a lens. Pick a chassis, weapons and modules for a custom unit, dive in a submarine or walk a Hermit turret to a new position.
 
 
 ## What else is in the mod
